@@ -1,0 +1,8 @@
+REAL-WORLD DATASET ANALYSIS REPORT
+========================================
+Total Records: 891
+Total Columns: 12
+Duplicate Records Remaining: 0
+Overall Survival Rate: 38.38%
+
+Dataset Analysis Completed Successfully.
